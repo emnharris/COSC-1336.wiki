@@ -21,8 +21,8 @@ Some understanding of your computer's command line (or terminal) will be helpful
 Learning some command line skills will also enable you to use Git, which I'm assuming you may be interested in (or already proficient at) considering this wiki is hosted on GitHub. I used [these resources](https://github.com/chalmerlowe/intro_to_sprinting) by ChalmerLowe to learn more about Git and the command line.
 
 ## Navigation
-* 1: 
-* 2:
-* 3:
+* [1: Introduction]()
+* [2: Input, Processing, and Output](https://github.com/emnharris/COSC-1336/wiki/2.-Input,-Processing,-and-Output)
+* [3: Decision Structures and Boolean Logic](https://github.com/emnharris/COSC-1336/wiki/3.-Decision-Structures-and-Boolean-Logic)
 * [4: Repetition Structures](https://github.com/emnharris/COSC-1336/wiki/4.-Repetition-Structures)
 * [5: Functions](https://github.com/emnharris/COSC-1336/wiki/Functions)
