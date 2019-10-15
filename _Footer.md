@@ -1,1 +1,1 @@
-If you're using this wiki to learn Python, I'd love to hear how it's going! Message me on Twitter [@em-dash-codes](https://twitter.com/emdashcodes)
+If you're using this wiki to learn Python, I'd love to hear how it's going! Message me on Twitter [@emdashcodes](https://twitter.com/emdashcodes)
