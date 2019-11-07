@@ -1,5 +1,7 @@
 ## Welcome to the COSC-1336 wiki! 
-You can use this wiki to navigate notes pertaining to the different Learning Modules for COSC 1336. The subject matter in these modules corresponds to the chapters in the programming fundamentals textbook _Starting Out With Python_ (4th edition) by Tony Gaddis. If you want access to the book, it's pretty inexpensive and easy to find online. You can probably even find it for free. The entire 3rd edition has been posted free to [academia.edu](https://www.academia.edu/35385265/Starting.Out.with.Python.3rd.Edition).
+"COSC 1336" refers to the class code for a community college course called "Fundamentals of Programming I," which introduces programming with the Python language. This course is available online at [Austin Community College](http://www6.austincc.edu/schedule/).
+
+You can use this wiki to navigate notes pertaining to the different Learning Modules for COSC 1336. The subject matter in these modules corresponds to the chapters in the programming fundamentals textbook _Starting Out With Python_ (4th edition) by Tony Gaddis. If you want access to the book, it's pretty inexpensive and easy to find online. You can probably even find it for free (the entire 3rd edition has been posted free to [academia.edu](https://www.academia.edu/35385265/Starting.Out.with.Python.3rd.Edition)).
 
 These notes are intended to be comprehensive enough for a newcomer to read them and either refresh themselves on Python or  begin learning the language. I myself am in the process of learning Python as I develop this wiki and the adjacent repo, so these notes are geared toward a beginner understanding of the language and programming fundamentals in general.
 
