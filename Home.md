@@ -1,4 +1,4 @@
-![python logo](https://en.wikipedia.org/wiki/Python_(programming_language)#/media/File:Python_logo_and_wordmark.svg)
+![python logo](https://github.com/emnharris/COSC-1336/blob/master/py-logo.png)
 # Background 
 "COSC 1336" refers to the class code for a community college course called "Fundamentals of Programming I," which introduces programming with the Python language. This course is available online at [Austin Community College](http://www6.austincc.edu/schedule/).
 
